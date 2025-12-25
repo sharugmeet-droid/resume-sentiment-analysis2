@@ -1,0 +1,17 @@
+[
+    {
+        "resume": "John Doe\n123 Main Street, New York, NY 10001\n(555) 123-4567 | john.doe@email.com | linkedin.com/in/johndoe\n\nSummary\nMarketing professional with 6+ years of experience in digital campaigns, SEO, and brand management. Proven track record of increasing online engagement by 40% year-over-year.\n\nExperience\nMarketing Manager | Bright Media Inc. | New York, NY | Jan 2020 \u2013 Present\n- Led a team of 5 in creating digital campaigns that generated $2.5M in new revenue.\n- Improved SEO rankings, resulting in a 60% increase in organic traffic.\n- Managed $500K annual marketing budget.\n\nMarketing Specialist | SocialWorks | Brooklyn, NY | Jun 2016 \u2013 Dec 2019\n- Developed social media campaigns that boosted follower growth by 120%.\n- Coordinated cross-channel marketing with sales team to improve lead conversion.\n\nEducation\nB.A. in Marketing | New York University | 2016\n",
+        "email": "john.doe@email.com",
+        "phone": "(555) 123-4567"
+    },
+    {
+        "resume": "Jane Smith\n456 Oak Avenue, Chicago, IL 60610\n(312) 987-6543 | jane.smith@email.com | github.com/janesmith\n\nSummary\nSoftware engineer with expertise in full-stack development, cloud computing, and DevOps. Skilled at solving complex problems with scalable, efficient solutions.\n\nSkills\n- Programming: Python, JavaScript, Java, C++\n- Web: React, Node.js, Django, Flask\n- Cloud: AWS, Azure, Docker, Kubernetes\n- Tools: Git, Jenkins, Terraform\n\nProjects\nE-commerce Web App\n- Built a full-stack web app with React and Django, integrated with Stripe API.\n- Deployed on AWS using Docker and CI/CD pipeline.\n\nIoT Monitoring System\n- Designed real-time monitoring solution with Raspberry Pi sensors.\n- Used MQTT and AWS IoT Core for communication and data storage.\n\nExperience\nSoftware Engineer | CloudTech Inc. | Chicago, IL | 2019 \u2013 Present\nIT Intern | Global Systems | Chicago, IL | 2018\n\nEducation\nB.S. in Computer Science | University of Illinois at Chicago | 2019\n",
+        "email": "jane.smith@email.com",
+        "phone": "(312) 987-6543"
+    },
+    {
+        "resume": "Michael Johnson\n789 Pine Road, Austin, TX 73301\n(737) 456-7890 | michael.j@email.com | portfolio.mjohnson.com\n\nProfile\nCreative graphic designer with 8 years of experience in branding, digital design, and UX/UI. Strong background in visual storytelling and client collaboration.\n\nKey Skills\n- Adobe Creative Suite (Photoshop, Illustrator, InDesign, XD)\n- UI/UX design & prototyping\n- Branding & visual identity\n- HTML/CSS, Figma, Sketch\n\nProfessional Experience\nSenior Graphic Designer | Creative Minds Agency | Austin, TX | 2018 \u2013 Present\n- Led rebranding efforts for 10+ clients, improving brand recognition.\n- Designed user-friendly interfaces for mobile and web apps, increasing user retention by 25%.\n\nGraphic Designer | Freelance | Austin, TX | 2014 \u2013 2018\n- Produced print and digital designs for local businesses.\n- Collaborated with clients to create consistent brand identities.\n\nEducation\nB.F.A. in Graphic Design | University of Texas at Austin | 2014\n",
+        "email": "michael.j@email.com",
+        "phone": "(737) 456-7890"
+    }
+]
